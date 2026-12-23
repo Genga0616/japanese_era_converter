@@ -1,0 +1,28 @@
+name: test
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    container: ros:jazzy
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          apt-get update
+          rosdep update
+          mkdir -p /root/ros2_ws/src
+          cp -r $GITHUB_WORKSPACE /root/ros2_ws/src/japanese_era_converter
+          cd /root/ros2_ws
+          rosdep install --from-paths src --ignore-src -r -y
+
+      - name: Build and test
+        run: |
+          source /opt/ros/jazzy/setup.bash
+          cd /root/ros2_ws
+          colcon build --packages-select japanese_era_converter
+          source install/setup.bash
+          colcon test --packages-select japanese_era_converter --event-handlers console_direct+
+          colcon test-result --verbose
