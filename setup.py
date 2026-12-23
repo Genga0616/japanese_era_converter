@@ -17,7 +17,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='Genga Ueda',
-    maintainer_email='s25c1008bz@chibatech.ac.com',
+    maintainer_email='s25c1008bz@chibatech.ac.jp',
     description='Convert Western year to Japanese era via ROS 2 topics.',
     license='BSD-3-Clause',
     tests_require=['pytest'],
