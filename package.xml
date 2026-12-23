@@ -4,7 +4,7 @@
   <name>japanese_era_converter</name>
   <version>0.0.0</version>
   <description>Convert Western year to Japanese era via ROS 2 topics.</description>
-  <maintainer email="s25c1008bz@chibatech.ac.com">Genga Ueda</maintainer>
+  <maintainer email="s25c1008bz@chibatech.ac.jp">Genga Ueda</maintainer>
   <license>BSD-3-Clause</license>
 
   <depend>rclpy</depend>
