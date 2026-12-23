@@ -3,9 +3,12 @@
 <package format="3">
   <name>japanese_era_converter</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="s25c1008bz@chibatech.ac.com">hana</maintainer>
+  <description>Convert Western year to Japanese era via ROS 2 topics.</description>
+  <maintainer email="s25c1008bz@chibatech.ac.com">Genga Ueda</maintainer>
   <license>BSD-3-Clause</license>
+
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Genga Ueda
+# SPDX-License-Identifier: BSD-3-Clause
+
 from setuptools import find_packages, setup
 
 package_name = 'japanese_era_converter'
@@ -13,17 +16,14 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='hana',
+    maintainer='Genga Ueda',
     maintainer_email='s25c1008bz@chibatech.ac.com',
-    description='TODO: Package description',
+    description='Convert Western year to Japanese era via ROS 2 topics.',
     license='BSD-3-Clause',
-    extras_require={
-        'test': [
-            'pytest',
-        ],
-    },
+    tests_require=['pytest'],
     entry_points={
         'console_scripts': [
+            'era_converter_node = japanese_era_converter.era_converter_node:main',
         ],
     },
 )
